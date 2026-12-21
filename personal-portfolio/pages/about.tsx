@@ -1,102 +1,63 @@
-import React from 'react'
-import Layout from '../components/layouts/Layout'
-import Introduction from '../components/Home Page/Introduction'
-import { Container, Row, Col,ListGroup, Button } from 'react-bootstrap'
-import GitHubCta from '../components/GitHubCta'
-import HireMe from '../components/Home Page/HireMe'
+import React from "react";
+import Link from "next/link";
+import Layout from "../components/portfolio/Layout";
+import Icon from "../components/portfolio/Icon";
+import { github } from "../lib/portfolio";
 
 
-
-export async function getStaticProps(context) {
-  
-
-    const [data] = await Promise.all([
-        fetch(process.env.NEXT_PUBLIC_PERSONAL_PORTFOLIO_API
-        ).then(r => r.json()),
-        
-      ]);
-    
-  
-      return {
-        props: {
-                data,
-               
-                
-        }
-        }
-  
-  };
-
-
-
-const about = ({data}) => {
-    let aspirations;
-    let hobbies;
-
-    if(data[0].ACF.hobbies && data[0].ACF.aspirations){
-        hobbies = JSON.parse(data[0].ACF.hobbies)
-        aspirations =  JSON.parse(data[0].ACF.aspirations)
-    } 
-
-    return (
+export default function About() {
+  return (
+    <Layout title="About">
+      <section className="page-intro">
+        <span className="accent-rule" />
+        <h1>Engineer. Builder. Always learning.</h1>
+        <p>I’m Raul Rodriguez, a software engineer working across the stack.</p>
+      </section>
+      <div className="about-grid">
+        <article className="panel about-copy">
+          <h2>Thoughtful software, from end to end.</h2>
+          <p>
+            I work with C#, ASP.NET Core, React, and TypeScript to build web
+            applications and APIs. I care about the details that make a system
+            understandable: clear contracts, simple architecture, and code that
+            is easy to change.
+          </p>
+          <p>
+            This portfolio is an ongoing engineering project of its own — a
+            place to share my work, document technical decisions, and experiment
+            with the next thing I want to learn.
+          </p>
+          <Link href="/engineering-lab">
+            <a className="button button-outline">Explore the engineering lab</a>
+          </Link>
+        </article>
+        <aside className="panel about-principles">
+          <Icon name="code" size={39} />
+          <h2>How I approach the work</h2>
+          <ul>
+            <li>Start with the simplest useful solution.</li>
+            <li>Make boundaries and responsibilities clear.</li>
+            <li>Validate behavior, not assumptions.</li>
+            <li>Keep learning through practical projects.</li>
+          </ul>
+        </aside>
+      </div>
+      <section className="panel contact-panel" id="contact">
         <div>
-            <Layout>
-                <Introduction image={data[0].ACF.about_me_image.sizes.medium} text={data[0].ACF.about_me}/>
-
-            <section className="dark-section">
-            <Container>
-                    <Row>
-                        <Col>
-                        <h2 className="section-header">Aspirations</h2>
-                        <ListGroup>
-                            {
-                                
-                               aspirations ? aspirations.map((e,index) =>{
-                                    return <ListGroup.Item key={index + e}>{e}</ListGroup.Item>
-                                }) : 
-                                <ListGroup>
-                                <ListGroup.Item>Cras justo odio</ListGroup.Item>
-                                <ListGroup.Item>Dapibus ac facilisis in</ListGroup.Item>
-                                <ListGroup.Item>Morbi leo risus</ListGroup.Item>
-                                <ListGroup.Item>Porta ac consectetur ac</ListGroup.Item>
-                                </ListGroup>
-                                
-                            }
-                        </ListGroup>
-                        </Col>
-
-                        <Col>
-                        <h2 className="section-header">Interest/Hobbies</h2>
-
-                        <ListGroup>
-                            {
-                                
-                               hobbies ? hobbies.map((e,index) =>{
-                                    return <ListGroup.Item key={index + e}>{e}</ListGroup.Item>
-                                }) : 
-                                <ListGroup>
-                                <ListGroup.Item>Cras justo odio</ListGroup.Item>
-                                <ListGroup.Item>Dapibus ac facilisis in</ListGroup.Item>
-                                <ListGroup.Item>Morbi leo risus</ListGroup.Item>
-                                <ListGroup.Item>Porta ac consectetur ac</ListGroup.Item>
-                                </ListGroup>
-                                
-                            }
-                        </ListGroup>
-                        </Col>
-                    </Row>
-                </Container>
-            </section>
-
-            <GitHubCta dark={false}  link={"https://github.com/raulthedeveloper"}/>
-                
-        <HireMe dark={true} text={data[0].ACF.hire_me}/>
-
-                
-            </Layout>
-            
+          <span className="eyebrow">Let’s connect</span>
+          <h2>Have something worth building?</h2>
+          <p>Explore my repositories and connect with me on GitHub.</p>
         </div>
-    )
+        <a
+          className="button button-primary"
+          href={github}
+          target="_blank"
+          rel="noreferrer"
+        >
+          <Icon name="github" />
+          Find me on GitHub
+        </a>
+      </section>
+    </Layout>
+  );
 }
-
-export default about

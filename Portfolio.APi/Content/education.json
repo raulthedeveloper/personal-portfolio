@@ -1,0 +1,26 @@
+{
+  "education": [
+    {
+      "id": 1,
+      "institution": "Northampton Community College",
+      "location": "Bethlehem, Pennsylvania",
+      "fieldOfStudy": "Computer Science",
+      "status": "Some college, no degree",
+      "note": "Ongoing according to the supplied résumé."
+    }
+  ],
+  "professionalDevelopment": [
+    {
+      "id": 1,
+      "description": "Completed online Udemy courses focused on .NET, .NET Core, SQL, and software design patterns."
+    },
+    {
+      "id": 2,
+      "description": "Received hands-on professional training through consulting agencies and enterprise environments, including Fast Track at Kamine Technology Group."
+    },
+    {
+      "id": 3,
+      "description": "Applied learned concepts to production applications, reinforcing architecture, maintainability, and performance practices."
+    }
+  ]
+}

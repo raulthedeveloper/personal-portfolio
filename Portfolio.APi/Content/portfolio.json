@@ -1,0 +1,246 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "slug": "profile",
+      "title": {
+        "rendered": "Portfolio profile"
+      },
+      "content": {
+        "rendered": ""
+      },
+      "excerpt": {
+        "rendered": ""
+      },
+      "ACF": {
+        "about_me_image": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "about_me_title": "Your portfolio",
+        "about_me": "<p>Replace this placeholder with your introduction.</p>",
+        "hire_me": "<p>Replace this placeholder with your availability and contact details.</p>",
+        "hobbies": "[]",
+        "aspirations": "[]"
+      }
+    }
+  ],
+  "skills": [],
+  "testimonials": [],
+  "projects": [
+    {
+      "id": 1,
+      "slug": "example-project-1",
+      "title": {
+        "rendered": "Example project 1"
+      },
+      "content": {
+        "rendered": ""
+      },
+      "excerpt": {
+        "rendered": ""
+      },
+      "ACF": {
+        "title": "Example project 1",
+        "headline": "Placeholder project",
+        "description": "<p>Replace this placeholder with your project description.</p>",
+        "site_url": "#",
+        "project_gif": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "screen_shot_1": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "technologies": "",
+        "features": "[]",
+        "github": "",
+        "testimonial": "",
+        "testimonial_headshot": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "testimonial_title": ""
+      }
+    },
+    {
+      "id": 2,
+      "slug": "example-project-2",
+      "title": {
+        "rendered": "Example project 2"
+      },
+      "content": {
+        "rendered": ""
+      },
+      "excerpt": {
+        "rendered": ""
+      },
+      "ACF": {
+        "title": "Example project 2",
+        "headline": "Placeholder project",
+        "description": "<p>Replace this placeholder with your project description.</p>",
+        "site_url": "#",
+        "project_gif": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "screen_shot_1": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "technologies": "",
+        "features": "[]",
+        "github": "",
+        "testimonial": "",
+        "testimonial_headshot": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "testimonial_title": ""
+      }
+    },
+    {
+      "id": 3,
+      "slug": "example-project-3",
+      "title": {
+        "rendered": "Example project 3"
+      },
+      "content": {
+        "rendered": ""
+      },
+      "excerpt": {
+        "rendered": ""
+      },
+      "ACF": {
+        "title": "Example project 3",
+        "headline": "Placeholder project",
+        "description": "<p>Replace this placeholder with your project description.</p>",
+        "site_url": "#",
+        "project_gif": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "screen_shot_1": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "technologies": "",
+        "features": "[]",
+        "github": "",
+        "testimonial": "",
+        "testimonial_headshot": {
+          "url": "/images/image_placeholder.jpg",
+          "sizes": {
+            "thumbnail": "/images/image_placeholder.jpg",
+            "medium": "/images/image_placeholder.jpg",
+            "large": "/images/image_placeholder.jpg"
+          }
+        },
+        "testimonial_title": ""
+      }
+    }
+  ],
+  "galleries": [
+    {
+      "id": 1,
+      "slug": "tech-icons",
+      "title": {
+        "rendered": "Tech Icons"
+      },
+      "gallery_data": {
+        "gallery": []
+      }
+    },
+    {
+      "id": 2,
+      "slug": "example-project-1",
+      "title": {
+        "rendered": "Example project 1"
+      },
+      "gallery_data": {
+        "gallery": [
+          {
+            "name": "example-1",
+            "title": "Example project 1",
+            "src": "/images/image_placeholder.jpg",
+            "alt": "Placeholder screenshot",
+            "link": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "slug": "example-project-2",
+      "title": {
+        "rendered": "Example project 2"
+      },
+      "gallery_data": {
+        "gallery": [
+          {
+            "name": "example-2",
+            "title": "Example project 2",
+            "src": "/images/image_placeholder.jpg",
+            "alt": "Placeholder screenshot",
+            "link": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "slug": "example-project-3",
+      "title": {
+        "rendered": "Example project 3"
+      },
+      "gallery_data": {
+        "gallery": [
+          {
+            "name": "example-3",
+            "title": "Example project 3",
+            "src": "/images/image_placeholder.jpg",
+            "alt": "Placeholder screenshot",
+            "link": ""
+          }
+        ]
+      }
+    }
+  ]
+}

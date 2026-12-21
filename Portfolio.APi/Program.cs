@@ -1,8 +1,15 @@
+using Portfolio.APi.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
+builder.Services.AddSingleton<PortfolioContentStore>();
+builder.Services.AddSingleton<ExperienceStore>();
+builder.Services.AddSingleton<TechnologyCatalog>();
+builder.Services.AddSingleton<ResumeContentStore>();
+builder.Services.AddSingleton<ResumeService>();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
@@ -14,31 +21,34 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 
-    app.Lifetime.ApplicationStarted.Register(() =>
+    if (builder.Configuration.GetValue("OpenBrowserOnStart", true))
     {
-        var address = app.Urls.FirstOrDefault(url => url.StartsWith("http://"))
-            ?? app.Urls.FirstOrDefault();
-
-        if (address is null)
+        app.Lifetime.ApplicationStarted.Register(() =>
         {
-            return;
-        }
+            var address = app.Urls.FirstOrDefault(url => url.StartsWith("http://"))
+                ?? app.Urls.FirstOrDefault();
 
-        var swaggerUrl = $"{address.TrimEnd('/')}/swagger";
-
-        try
-        {
-            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(swaggerUrl)
+            if (address is null)
             {
-                UseShellExecute = true
-            });
-        }
-        catch (Exception exception) when (exception is System.ComponentModel.Win32Exception
-            or InvalidOperationException)
-        {
-            app.Logger.LogWarning(exception, "Could not open the browser. Swagger: {SwaggerUrl}", swaggerUrl);
-        }
-    });
+                return;
+            }
+
+            var swaggerUrl = $"{address.TrimEnd('/')}/swagger";
+
+            try
+            {
+                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(swaggerUrl)
+                {
+                    UseShellExecute = true
+                });
+            }
+            catch (Exception exception) when (exception is System.ComponentModel.Win32Exception
+                or InvalidOperationException)
+            {
+                app.Logger.LogWarning(exception, "Could not open the browser. Swagger: {SwaggerUrl}", swaggerUrl);
+            }
+        });
+    }
 }
 
 app.UseHttpsRedirection();

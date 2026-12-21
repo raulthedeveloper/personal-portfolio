@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "name": "Raul Rodriguez",
+  "title": "Full-Stack Software Engineer",
+  "location": "Allentown, Pennsylvania",
+  "summary": [
+    "Results-driven Software Engineer with a strong foundation in JavaScript and PHP, and extensive experience building and maintaining applications using .NET and .NET Core, with a focus on Blazor and MVC frameworks.",
+    "Experienced in applying design patterns such as MVVM, Factory, and Decorator to deliver scalable, maintainable, high-quality software solutions.",
+    "Skilled in SQL query development, stored procedures, and Excel-based reporting. Experienced in Agile/Scrum environments, JIRA, Git, production application support, Zendesk, and cross-functional collaboration."
+  ]
+}

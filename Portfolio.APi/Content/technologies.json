@@ -1,0 +1,206 @@
+{
+  "categories": [
+    {
+      "id": "backend",
+      "name": "Backend engineering"
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend engineering"
+    },
+    {
+      "id": "data",
+      "name": "Databases and reporting"
+    },
+    {
+      "id": "architecture",
+      "name": "Architecture and design patterns"
+    },
+    {
+      "id": "tools",
+      "name": "Engineering tools and methodologies"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "csharp",
+      "name": "C#",
+      "categoryId": "backend"
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET",
+      "categoryId": "backend"
+    },
+    {
+      "id": "dotnet-framework",
+      "name": ".NET Framework",
+      "categoryId": "backend"
+    },
+    {
+      "id": "dotnet-core",
+      "name": ".NET Core",
+      "categoryId": "backend"
+    },
+    {
+      "id": "aspnet-mvc",
+      "name": "ASP.NET MVC",
+      "categoryId": "backend"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "categoryId": "backend"
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel",
+      "categoryId": "backend"
+    },
+    {
+      "id": "laravel-sanctum",
+      "name": "Laravel Sanctum",
+      "categoryId": "backend"
+    },
+    {
+      "id": "expressjs",
+      "name": "Express.js",
+      "categoryId": "backend"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "vuejs",
+      "name": "Vue.js",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "blazor",
+      "name": "Blazor",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "scss",
+      "name": "SCSS",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "telerik-ui",
+      "name": "Telerik UI",
+      "categoryId": "frontend"
+    },
+    {
+      "id": "sql-server",
+      "name": "Microsoft SQL Server",
+      "categoryId": "data"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "categoryId": "data"
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "categoryId": "data"
+    },
+    {
+      "id": "sql-query-development",
+      "name": "SQL query development",
+      "categoryId": "data"
+    },
+    {
+      "id": "stored-procedures",
+      "name": "Stored procedures",
+      "categoryId": "data"
+    },
+    {
+      "id": "excel-reporting",
+      "name": "Excel-based reporting",
+      "categoryId": "data"
+    },
+    {
+      "id": "mvvm",
+      "name": "MVVM",
+      "categoryId": "architecture"
+    },
+    {
+      "id": "factory-pattern",
+      "name": "Factory Pattern",
+      "categoryId": "architecture"
+    },
+    {
+      "id": "decorator-pattern",
+      "name": "Decorator Pattern",
+      "categoryId": "architecture"
+    },
+    {
+      "id": "flux",
+      "name": "Flux Architecture",
+      "categoryId": "architecture"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "categoryId": "tools"
+    },
+    {
+      "id": "bitbucket",
+      "name": "Bitbucket",
+      "categoryId": "tools"
+    },
+    {
+      "id": "jira",
+      "name": "JIRA",
+      "categoryId": "tools"
+    },
+    {
+      "id": "zendesk",
+      "name": "Zendesk",
+      "categoryId": "tools"
+    },
+    {
+      "id": "agile-scrum",
+      "name": "Agile/Scrum",
+      "categoryId": "tools"
+    },
+    {
+      "id": "sdlc",
+      "name": "Software Development Lifecycle",
+      "categoryId": "tools"
+    },
+    {
+      "id": "technical-consulting",
+      "name": "Technical consulting",
+      "categoryId": "tools"
+    },
+    {
+      "id": "production-support",
+      "name": "Production application support",
+      "categoryId": "tools"
+    }
+  ]
+}

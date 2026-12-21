@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "details": {
+      "title": "Programmer II (C#/.NET)",
+      "company": "Weston Solutions",
+      "location": "Remote",
+      "startDate": "2024-07",
+      "endDate": null,
+      "current": true,
+      "datesConfirmed": true,
+      "description": "Developed, maintained, and enhanced more than five applications using ASP.NET MVC, supporting new features and legacy systems.",
+      "technologyIds": [
+        "csharp",
+        "dotnet-framework",
+        "aspnet-mvc",
+        "sql-server",
+        "telerik-ui"
+      ],
+      "technologies": [
+        "C#",
+        ".NET Framework",
+        "ASP.NET MVC",
+        "Microsoft SQL Server",
+        "Telerik UI"
+      ],
+      "responsibilities": [
+        "Built and supported full-stack applications leveraging Microsoft SQL Server and the .NET technology stack, handling thousands of records per application.",
+        "Collaborated within cross-functional teams of three to six members and worked directly with more than five clients.",
+        "Worked closely with EPA, USPS, and additional government agencies to support federal program requirements and reporting standards.",
+        "Participated in weekly sprint, team, and stakeholder meetings across concurrent projects."
+      ],
+      "achievements": [
+        "Implemented Telerik UI components across multiple modules, improving UI consistency and reducing frontend development time by approximately 20%.",
+        "Served as Lead Programmer on more than three government-supported applications, overseeing development, code quality, and technical direction."
+      ],
+      "status": "published"
+    },
+    "updatedAt": "2026-12-21T02:52:06.620027+00:00"
+  },
+  {
+    "id": 2,
+    "details": {
+      "title": "Software Engineer",
+      "company": "Kamine Technology Group",
+      "location": "",
+      "startDate": "2022-06",
+      "endDate": "2024-03",
+      "current": false,
+      "datesConfirmed": true,
+      "description": "Utilized .NET and .NET Core across legacy and new applications, implementing Blazor and applying MVVM to improve rendering efficiency and data flow consistency.",
+      "technologyIds": [
+        "csharp",
+        "dotnet",
+        "dotnet-core",
+        "blazor",
+        "sql",
+        "git",
+        "bitbucket",
+        "jira",
+        "mvvm",
+        "factory-pattern",
+        "decorator-pattern",
+        "agile-scrum"
+      ],
+      "technologies": [
+        "C#",
+        ".NET",
+        ".NET Core",
+        "Blazor",
+        "SQL",
+        "Git",
+        "Bitbucket",
+        "JIRA",
+        "MVVM",
+        "Factory Pattern",
+        "Decorator Pattern",
+        "Agile/Scrum"
+      ],
+      "responsibilities": [
+        "Participated in daily Scrum ceremonies and three-week sprint cycles, helping prioritize and resolve 20–30 JIRA tickets per sprint.",
+        "Collaborated with a cross-functional team of six to eight engineers to replace legacy applications, contributing across the software development lifecycle.",
+        "Used Git and Bitbucket for version control, branching, merging, and conflict resolution."
+      ],
+      "achievements": [
+        "Implemented Factory and Decorator design patterns while supporting more than ten stored procedures and APIs.",
+        "Learned and implemented Blazor within weeks of onboarding.",
+        "Analyzed and refactored legacy codebases, reducing defects and improving long-term maintainability."
+      ],
+      "status": "published"
+    },
+    "updatedAt": "2026-12-21T02:52:06.620284+00:00"
+  },
+  {
+    "id": 3,
+    "details": {
+      "title": "Software Developer (Laravel/PHP)",
+      "company": "BLAST Media LLC",
+      "location": "",
+      "startDate": "2021-03",
+      "endDate": "2022-11",
+      "current": false,
+      "datesConfirmed": true,
+      "description": "Resolved more than 50 bugs, redesigned key web pages, and migrated websites to new server environments.",
+      "technologyIds": [
+        "php",
+        "laravel",
+        "laravel-sanctum",
+        "react",
+        "git"
+      ],
+      "technologies": [
+        "PHP",
+        "Laravel",
+        "Laravel Sanctum",
+        "React",
+        "Git"
+      ],
+      "responsibilities": [
+        "Redesigned artist profile pages for more than 20 musicians.",
+        "Implemented e-commerce integrations for digital music and merchandise.",
+        "Developed interactive artist profile features to improve fan engagement and usability."
+      ],
+      "achievements": [
+        "Promoted from Intern to Full-Time Consultant within four months.",
+        "Contributed to hiring and training three to five interns.",
+        "Built and enhanced applications using Laravel, React, and Laravel Sanctum."
+      ],
+      "status": "published"
+    },
+    "updatedAt": "2026-12-21T02:52:06.620463+00:00"
+  },
+  {
+    "id": 4,
+    "details": {
+      "title": "Software Developer (JavaScript)",
+      "company": "Lilo Consulting LLC",
+      "location": "Remote",
+      "startDate": "2022-04",
+      "endDate": "2022-07",
+      "current": false,
+      "datesConfirmed": true,
+      "description": "Collaborated on the launch of an Education Management System while working under contract with Sync Grades.",
+      "technologyIds": [
+        "javascript",
+        "vuejs",
+        "expressjs",
+        "postgresql",
+        "flux"
+      ],
+      "technologies": [
+        "JavaScript",
+        "Vue.js",
+        "Express.js",
+        "PostgreSQL",
+        "Flux Architecture"
+      ],
+      "responsibilities": [
+        "Worked as part of a four-to-six-person development team.",
+        "Developed dynamic, responsive interfaces using Vue.js and supported backend services using Express.js."
+      ],
+      "achievements": [
+        "Designed and implemented more than ten reusable Vue components.",
+        "Integrated PostgreSQL to support application workflows.",
+        "Implemented Flux architecture for application state and data flow management."
+      ],
+      "status": "published"
+    },
+    "updatedAt": "2026-12-21T02:52:06.620633+00:00"
+  },
+  {
+    "id": 5,
+    "details": {
+      "title": "Software Developer (.NET)",
+      "company": "Genspark / Pyramid Consulting",
+      "location": "Remote",
+      "startDate": "2021-12",
+      "endDate": "2022-06",
+      "current": false,
+      "datesConfirmed": true,
+      "description": "Participated in daily .NET development training.",
+      "technologyIds": [
+        "csharp",
+        "dotnet",
+        "dotnet-core",
+        "sql-server"
+      ],
+      "technologies": [
+        "C#",
+        ".NET",
+        ".NET Core",
+        "Microsoft SQL Server"
+      ],
+      "responsibilities": [
+        "Worked within a consulting agency environment supporting multiple client engagements.",
+        "Supported client acquisition through technical training sessions and demonstrations.",
+        "Developed and maintained proof-of-concept and recruitment-focused applications."
+      ],
+      "achievements": [
+        "Completed more than 100 hours of structured technical training and hands-on labs."
+      ],
+      "status": "published"
+    },
+    "updatedAt": "2026-12-21T02:52:06.620865+00:00"
+  }
+]

@@ -1,6 +1,33 @@
-@Portfolio.APi_HostAddress = http://localhost:5163
+@host = http://localhost:5163
 
-GET {{Portfolio.APi_HostAddress}}/weatherforecast/
+### PersonalPortfolio
+GET {{host}}/wp-json/wp/v2/personal_portfolio
 Accept: application/json
 
-###
+### TechSkills
+GET {{host}}/wp-json/wp/v2/tech_skills
+Accept: application/json
+
+### Testimonials
+GET {{host}}/wp-json/wp/v2/testimonials
+Accept: application/json
+
+### PortfolioItems
+GET {{host}}/wp-json/wp/v2/portfolio_item
+Accept: application/json
+
+### Galleries
+GET {{host}}/wp-json/wp/v2/envira-gallery
+Accept: application/json
+
+### Single project
+GET {{host}}/wp-json/wp/v2/portfolio_item/1
+Accept: application/json
+
+### Aggregated public resume
+GET {{host}}/api/resume
+Accept: application/json
+
+### Shared technology catalog
+GET {{host}}/api/technologies
+Accept: application/json
