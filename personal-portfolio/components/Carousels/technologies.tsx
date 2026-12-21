@@ -1,13 +1,16 @@
 import React from 'react'
 import Slider from "react-slick";
-import "../../node_modules/slick-carousel/slick/slick.css"
-import "../../node_modules/slick-carousel/slick/slick-theme.css";
 import { Card } from 'react-bootstrap';
 import ImageNext from 'next/image'
 
 
 interface Props {
-    iconsLinks:string
+  iconLinks: {
+    link: string
+    src: string
+    alt: string
+    title: string
+  }[]
 }
 
  const technologies:React.FC<Props> = ({iconLinks}) =>{
@@ -46,7 +49,7 @@ interface Props {
               
               iconLinks.map((link,index) =>{
                   
-                  return <Card key={index + link} className="bg-dark">
+                  return <Card key={`${index}-${link.link}`} className="bg-dark">
                     
                   <Card.Body>
 

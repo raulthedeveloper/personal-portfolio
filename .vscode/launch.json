@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Portfolio: API",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "portfolio: build API",
+      "program": "${workspaceFolder}/Portfolio.APi/bin/Debug/net10.0/Portfolio.APi.dll",
+      "cwd": "${workspaceFolder}/Portfolio.APi",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5163"
+      }
+    },
+    {
+      "name": "Portfolio: Frontend",
+      "type": "pwa-node",
+      "request": "launch",
+      "runtimeExecutable": "node",
+      "program": "${workspaceFolder}/personal-portfolio/node_modules/next/dist/bin/next",
+      "args": [
+        "dev",
+        "--port",
+        "3000"
+      ],
+      "cwd": "${workspaceFolder}/personal-portfolio",
+      "env": {
+        "NODE_OPTIONS": "--openssl-legacy-provider"
+      },
+      "console": "internalConsole",
+      "outputCapture": "std",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "serverReadyAction": {
+        "pattern": "started server on",
+        "uriFormat": "http://localhost:3000",
+        "action": "debugWithChrome",
+        "webRoot": "${workspaceFolder}/personal-portfolio",
+        "killOnServerStop": true
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Portfolio: Full stack",
+      "configurations": [
+        "Portfolio: API",
+        "Portfolio: Frontend"
+      ],
+      "stopAll": true,
+      "presentation": {
+        "order": 1
+      }
+    }
+  ]
+}

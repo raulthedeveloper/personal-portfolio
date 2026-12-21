@@ -1,8 +1,5 @@
 import React,{useState} from 'react'
 import Slider from "react-slick";
-import 'bootstrap/dist/css/bootstrap.min.css';
-import "../../node_modules/slick-carousel/slick/slick.css"
-import "../../node_modules/slick-carousel/slick/slick-theme.css";
 import { Container,Image, Card, Button, Modal } from 'react-bootstrap';
 import AppModal from '../AppModal';
 
@@ -30,7 +27,7 @@ const Testimonial = ({data, dataType}) => {
 
               {
                   // Maps Through prop sent from Home page filled with wp api
-                  data.map((e:object[],index:number) =>{
+                  data.map((e:any,index:number) =>{
                     const [show, setShow] = useState(false);
                     const handleClose = () => setShow(false);
                     const handleShow = () => setShow(true);
@@ -69,7 +66,7 @@ const Testimonial = ({data, dataType}) => {
                           </Modal>
 
                           {
-                            dataType == 'array' ? <AppModal data={data}/> : null
+                            dataType == 'array' ? <AppModal data={data} dataType={dataType}/> : null
                           }
                             
                         </Card.Footer>
