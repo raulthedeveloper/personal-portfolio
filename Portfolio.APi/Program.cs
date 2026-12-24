@@ -1,4 +1,6 @@
 using Portfolio.APi.Services;
+using Microsoft.EntityFrameworkCore;
+using Portfolio.APi.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -12,6 +14,7 @@ builder.Services.AddSingleton<ResumeContentStore>();
 builder.Services.AddSingleton<ResumeService>();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
 
 var app = builder.Build();
 

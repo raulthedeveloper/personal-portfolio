@@ -36,7 +36,7 @@
       ],
       "status": "published"
     },
-    "updatedAt": "2026-12-21T02:52:06.620027+00:00"
+    "updatedAt": "2026-12-23T01:14:24.581310+00:00"
   },
   {
     "id": 2,
@@ -142,15 +142,11 @@
       "datesConfirmed": true,
       "description": "Collaborated on the launch of an Education Management System while working under contract with Sync Grades.",
       "technologyIds": [
-        "javascript",
-        "vuejs",
         "expressjs",
         "postgresql",
         "flux"
       ],
       "technologies": [
-        "JavaScript",
-        "Vue.js",
         "Express.js",
         "PostgreSQL",
         "Flux Architecture"
@@ -166,7 +162,7 @@
       ],
       "status": "published"
     },
-    "updatedAt": "2026-12-21T02:52:06.620633+00:00"
+    "updatedAt": "2026-12-23T01:11:39.538108+00:00"
   },
   {
     "id": 5,
