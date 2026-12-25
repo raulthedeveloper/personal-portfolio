@@ -1,7 +1,7 @@
 using System.Text.Json;
-using Portfolio.APi.Models;
+using Portfolio.Api.Models;
 
-namespace Portfolio.APi.Services;
+namespace Portfolio.Api.Services;
 
 public sealed class ExperienceStore(IWebHostEnvironment environment, TechnologyCatalog catalog)
 {

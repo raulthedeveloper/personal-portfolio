@@ -7,7 +7,7 @@
       "command": "dotnet",
       "args": [
         "build",
-        "${workspaceFolder}/Portfolio.APi/Portfolio.APi.csproj"
+        "${workspaceFolder}/Portfolio.Api/Portfolio.Api.csproj"
       ],
       "problemMatcher": "$msCompile",
       "group": "build"

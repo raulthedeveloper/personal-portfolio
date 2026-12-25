@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace Portfolio.APi.Models;
+namespace Portfolio.Api.Models;
 
 public sealed record ExperienceInput : IValidatableObject
 {

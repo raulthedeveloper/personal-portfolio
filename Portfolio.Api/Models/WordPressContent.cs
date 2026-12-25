@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace Portfolio.APi.Models;
+namespace Portfolio.Api.Models;
 
 // Names intentionally match the WordPress responses used by the frontend.
 public sealed record RenderedText(string Rendered);

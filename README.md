@@ -3,7 +3,7 @@
 A monorepo for Raul Rodriguez’s portfolio and its ASP.NET Core content API.
 
 - `personal-portfolio/`: Next.js + React + TypeScript public site and local CMS.
-- `Portfolio.APi/`: .NET 10 API and file-backed content persistence.
+- `Portfolio.Api/`: .NET 10 API and file-backed content persistence.
 - `.vscode/`: individual and combined debug configurations.
 
 ## Run locally
@@ -14,7 +14,7 @@ The recommended C# extension, Google Chrome, .NET 10, Node.js, and npm are requi
 Or use separate terminals from this folder:
 
 ```bash
-dotnet run --project Portfolio.APi --launch-profile http
+dotnet run --project Portfolio.Api --launch-profile http
 ```
 
 ```bash
@@ -42,7 +42,7 @@ on Home, Experience, and Resume on the next request. Drafts are private to the
 local CMS. Dates remain unconfirmed until explicitly confirmed in the editor.
 Published experience is populated from the approved professional résumé, including overlapping employment periods and the supplied approximate metrics.
 
-Experience is saved atomically in `Portfolio.APi/Content/experience.json` and
+Experience is saved atomically in `Portfolio.Api/Content/experience.json` and
 survives API restarts. This single-process file store is an initial persistence
 implementation; PostgreSQL is planned. Other CMS collections currently provide
 read-only previews of the existing WordPress-compatible content library.
@@ -60,8 +60,8 @@ controllers remain available for the older content collections.
 ## Verify
 
 ```bash
-dotnet build Portfolio.APi
-python3 Portfolio.APi/tests/experience_contracts.py
+dotnet build Portfolio.Api
+python3 Portfolio.Api/tests/experience_contracts.py
 npm --prefix personal-portfolio run typecheck
 NODE_OPTIONS=--openssl-legacy-provider npm --prefix personal-portfolio run build
 ```
@@ -77,10 +77,10 @@ running content API. A missing API displays an explicit unavailable state.
 technologies, education, and professional development. `/resume` renders this
 response server-side without professional content embedded in React components.
 
-- `Portfolio.APi/Content/profile.json`: public name, title, location, and summary.
-- `Portfolio.APi/Content/experience.json`: published/draft employment records.
-- `Portfolio.APi/Content/technologies.json`: stable technology and category IDs.
-- `Portfolio.APi/Content/education.json`: education and professional development.
+- `Portfolio.Api/Content/profile.json`: public name, title, location, and summary.
+- `Portfolio.Api/Content/experience.json`: published/draft employment records.
+- `Portfolio.Api/Content/technologies.json`: stable technology and category IDs.
+- `Portfolio.Api/Content/education.json`: education and professional development.
 
 Experience uses `technologyIds` relationships. Existing APIs retain the
 `technologies` display-name array for compatibility; IDs determine canonical
@@ -100,5 +100,5 @@ after changing the technology catalog. For changes to the .NET code, restart
 Additional contract tests:
 
 ```bash
-python3 Portfolio.APi/tests/resume_contracts.py
+python3 Portfolio.Api/tests/resume_contracts.py
 ```

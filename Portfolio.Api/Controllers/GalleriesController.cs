@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-using Portfolio.APi.Models;
-using Portfolio.APi.Services;
+using Portfolio.Api.Models;
+using Portfolio.Api.Services;
 
-namespace Portfolio.APi.Controllers;
+namespace Portfolio.Api.Controllers;
 
 [ApiController]
 [Route("wp-json/wp/v2/envira-gallery")]

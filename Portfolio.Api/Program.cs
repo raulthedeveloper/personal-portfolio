@@ -1,6 +1,8 @@
-using Portfolio.APi.Services;
+using Portfolio.Api.Services;
 using Microsoft.EntityFrameworkCore;
-using Portfolio.APi.Data;
+using Portfolio.Api.Data;
+using System;
+using System.IO;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,6 +16,15 @@ builder.Services.AddSingleton<ResumeContentStore>();
 builder.Services.AddSingleton<ResumeService>();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+
+
+builder.Services.AddDbContext<AppDbContext>(options =>
+{
+    options.UseNpgsql(
+        builder.Configuration.GetConnectionString("PortfolioDb")
+    );
+});
 
 
 var app = builder.Build();

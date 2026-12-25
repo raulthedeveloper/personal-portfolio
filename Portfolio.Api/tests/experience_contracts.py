@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DLL = ROOT / "bin/Debug/net10.0/Portfolio.APi.dll"
+DLL = ROOT / "bin/Debug/net10.0/Portfolio.Api.dll"
 
 
 def request(base, path, method="GET", payload=None):

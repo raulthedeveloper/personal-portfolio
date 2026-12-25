@@ -1,6 +1,6 @@
-using Portfolio.APi.Models;
+using Portfolio.Api.Models;
 
-namespace Portfolio.APi.Services;
+namespace Portfolio.Api.Services;
 
 public sealed class ResumeService(
     ResumeContentStore content, ExperienceStore experience, TechnologyCatalog catalog)

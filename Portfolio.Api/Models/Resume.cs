@@ -1,4 +1,4 @@
-namespace Portfolio.APi.Models;
+namespace Portfolio.Api.Models;
 
 // Explicit public DTOs deliberately omit personal contact information.
 public sealed record ResumeProfileDto(
