@@ -18,11 +18,22 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 
+var connectionString = builder.Configuration.GetConnectionString("PortfolioDb");
+
+
+if(string.IsNullOrWhiteSpace(connectionString))
+{
+    throw new InvalidOperationException(
+        "PortfolioDb connection string is missing."
+    );
+
+}
+
 
 builder.Services.AddDbContext<AppDbContext>(options =>
 {
     options.UseNpgsql(
-        builder.Configuration.GetConnectionString("PortfolioDb")
+        connectionString
     );
 });
 
