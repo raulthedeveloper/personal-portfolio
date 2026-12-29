@@ -73,3 +73,79 @@ education, and employment changes are read on subsequent requests.
 Run `python3 tests/resume_contracts.py` after building to verify public-field
 exclusion, supplied dates/metrics, relationships, draft filtering, and earlier
 WordPress-compatible read routes.
+
+## One-time technology catalog import
+
+After the existing catalog migrations have been applied, run from `Portfolio.Api/`:
+
+```bash
+dotnet run -- --import-technologies
+```
+
+Or from the monorepo root:
+
+```bash
+dotnet run --project Portfolio.Api -- --import-technologies
+```
+
+The normal development launch profile selects Development. The command uses the
+existing `ConnectionStrings:PortfolioDb` configuration, including User Secrets;
+confirm it identifies the intended PostgreSQL database before importing. The
+command exits after the import and never starts the HTTP server or opens Swagger.
+Outside Development it refuses to run. Normal API startup never invokes it.
+
+`TechnologyImportService` is scoped, matching `AppDbContext`. It reads
+`Content/technologies.json` through the existing `TechnologyCatalogDto` and maps
+categories and technologies to the existing EF entities with unchanged IDs.
+Validation rejects missing arrays, null records, blank/duplicate IDs, whitespace
+in IDs, names outside the required 1–100 character limit, and missing category
+references. It rejects invalid input rather than silently trimming or changing it.
+
+Records are compared by ID. Exact ordinal name matches are skipped; technologies
+must also have an identical `CategoryId`. A changed name or relationship is a
+conflict. No matching-by-name, update, or delete is performed. Unrelated database
+records are left alone. Any conflict rejects the whole import before inserting
+new records, and reports the record ID and differing field names without dumping
+current or incoming values.
+
+All database comparison and insertion work takes place in one Serializable
+transaction. Save failures roll back the transaction. Concurrent writers can
+cause a transaction failure; resolve the issue and rerun. If a connection fails
+while committing, completion can be uncertain, but a rerun safely skips rows that
+were already committed.
+
+For empty catalog tables, the current source reports five inserted categories and
+36 inserted technologies (41 total). An identical rerun reports zero inserted
+and 41 skipped. Output includes per-type and total inserted/skipped/conflicting
+counts. On conflicts, insertion counts are zero; other missing rows are withheld.
+
+Exit codes:
+
+- `0`: success, including an unchanged rerun.
+- `1`: conflicts or an I/O/database/runtime failure.
+- `2`: semantic JSON validation failed, or the environment is not Development.
+
+Database exception details and connection strings are omitted from CLI output.
+The importer does not create schema, apply migrations, or run automatically.
+The existing API contracts, JSON files, and JSON-backed services remain in place.
+
+### Importer integration tests
+
+With Docker running and the `postgres:17` image already available, run from the
+monorepo root:
+
+```bash
+python3 tests/run_technology_import_tests.py
+```
+
+The runner builds the console test harness, starts its own temporary PostgreSQL
+container with random test credentials and a tmpfs data directory, then removes
+only that container. It does not use application credentials, containers, or
+persistent volumes. The harness also refuses connection strings unless they
+identify a loopback database named `portfolio_import_test_*`.
+
+Tests exercise first import, unchanged reruns, partial imports and unrelated
+content, category/technology conflicts, malformed and invalid input, rollback
+after an actual database constraint failure, CLI counts/exit codes, and the
+production guard. Existing migrations are applied only inside the disposable test
+database; no new migrations are generated.
