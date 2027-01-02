@@ -1,6 +1,9 @@
 using Microsoft.AspNetCore.Mvc;
 using Portfolio.Api.Models;
 using Portfolio.Api.Services;
+using Portfolio.Api.Data;
+using Microsoft.EntityFrameworkCore;
+
 
 namespace Portfolio.Api.Controllers;
 
@@ -15,8 +18,21 @@ public sealed class ResumeController(ResumeService resume) : ControllerBase
 
 [ApiController]
 [Route("api/technologies")]
-public sealed class TechnologiesController(TechnologyCatalog catalog) : ControllerBase
+public sealed class TechnologiesController(TechnologyCatalog catalog, AppDbContext db) : ControllerBase
 {
     [HttpGet]
-    public ActionResult<TechnologyCatalogDto> Get() => Ok(catalog.Content);
+public async Task<ActionResult<TechnologyCatalogDto>> Get()
+{
+    var categories = await db.TechnologyCategories
+        .AsNoTracking()
+        .Select(c => new TechnologyCategoryDto(c.Id, c.Name))
+        .ToListAsync();
+
+    var technologies = await db.Technologies
+        .AsNoTracking()
+        .Select(t => new TechnologyDto(t.Id, t.Name, t.CategoryId))
+        .ToListAsync();
+
+    return Ok(new TechnologyCatalogDto(categories, technologies));
+}
 }
